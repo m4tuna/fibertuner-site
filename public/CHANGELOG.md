@@ -2,6 +2,15 @@
 
 All notable changes to Fibertuner are documented here.
 
+## [2.46.0] - 2026-12-21
+
+## What's Changed
+* feat: native screensaver + single-queue Plex identity by @m4tuna in https://github.com/m4tuna/fibertuner/pull/211
+* fix: re-sign screensaver after universal merge so notarization passes by @m4tuna in https://github.com/m4tuna/fibertuner/pull/212
+
+
+**Full Changelog**: https://github.com/m4tuna/fibertuner/compare/v2.44.0...v2.46.0
+
 ## [2.44.0] - 2026-11-25
 
 ## What's Changed
