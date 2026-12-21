@@ -2,6 +2,14 @@
 
 All notable changes to Fibertuner are documented here.
 
+## [2.47.0] - 2026-12-21
+
+## What's Changed
+* feat: settings toggles (replace-queue modal, instrumental/demo filters) + featuring artist fix by @m4tuna in https://github.com/m4tuna/fibertuner/pull/208
+
+
+**Full Changelog**: https://github.com/m4tuna/fibertuner/compare/v2.46.1...v2.47.0
+
 ## [2.46.1] - 2026-12-21
 
 ## What's Changed
