@@ -2,6 +2,14 @@
 
 All notable changes to Fibertuner are documented here.
 
+## [2.46.1] - 2026-12-21
+
+## What's Changed
+* fix: restore never-ending queue replenish after album ends by @m4tuna in https://github.com/m4tuna/fibertuner/pull/213
+
+
+**Full Changelog**: https://github.com/m4tuna/fibertuner/compare/v2.46.0...v2.46.1
+
 ## [2.46.0] - 2026-12-21
 
 ## What's Changed
